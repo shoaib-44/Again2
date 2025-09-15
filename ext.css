@@ -1,0 +1,84 @@
+.style {
+font-size: 50px;
+}
+.pstyle{
+    font-style: italic;
+
+}
+.blog{
+    background-color: aqua;
+    border: 10px solid blueviolet;
+    border-radius: 10px;
+    box-shadow: 10px 10px 5px blue;
+    margin: 30px;
+    padding: 10px;
+}
+.type {
+
+    text-align: left;
+    text-decoration: underline;
+
+}
+#big{
+    font-size: 10px;
+}
+.visible {
+    visibility: hidden;
+
+}
+.full{
+    display:block;
+}
+.visi{
+    display:none;
+}
+.in{
+display: inline-block;
+font-size: 20px;
+}
+.head{
+  height: 300px;
+  text-align: center;
+  margin-top:80px;
+  font-size: 100px;
+  text-decoration: underline;
+  color: peru;
+  background-image: url('download.jfif');
+  background-repeat: no-repeat;
+  background-size: cover;
+  box-shadow: 10px 10px 10px;
+
+}
+.bo{
+    text-align: justify;
+    font-size: 50px;
+    border: 10px  blueviolet;
+    border-style: solid;
+    border-width: 10px;
+    border-radius: 15px;
+    box-shadow: 10px 10px 10px tan;
+    margin-right: 1500px ;
+    margin-left: 50px;
+    /* padding: 50px; */
+    padding-left: 30px;
+    padding-top: 0px;
+    margin-top: 20px;
+    color: aqua;
+    background-color: tan;
+
+}
+#my{
+
+    color: red;
+    border: 5px solid khaki ;
+    border-radius: 20px;
+    text-align: center;
+    text-decoration: overline blue;
+    padding-top: 10px;
+    display: block;
+}
+#co{
+
+    color: black;
+    text-decoration: line-through;
+}
